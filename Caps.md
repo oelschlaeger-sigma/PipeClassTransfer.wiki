@@ -1,5 +1,5 @@
 ## Type Cap
-Type to describe input values for caps, extends pipe.
+Type to describe input values for caps, extends [Pipe](https://github.com/sigmaIngUn/PipeClassTransfer/wiki/Pipe).
 
 ### Attributes and Elements
 |Kind|Name|Type|Description|
