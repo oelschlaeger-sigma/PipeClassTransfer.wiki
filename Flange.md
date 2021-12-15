@@ -1,5 +1,5 @@
 ## Type Flange
-Type to describe input values for Flanges
+Type to describe input values for Flanges, extends [Component](https://github.com/sigmaIngUn/PipeClassTransfer/wiki/Component)
 
 |Kind|Name|Type|Description|
 |---|---|---|---|
